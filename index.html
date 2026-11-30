@@ -95,24 +95,51 @@
         
     </section>
 
+<!-- Farvevælger i toppen af siden -->
+<section class="color-picker">
 
-    <section class="color-picker">
+<!-- Billederne af produkterne -->
+    <article class="product-gallery">
 
-        <img src="Images/produktImages/BlaaHandFlip.png" alt="Hånd der holder Lumina højtaleren i blå">
-    
-        <article class="color-pickerbox">
-         <button class="color lilac" aria-label= "lilac"></button>
-         <button class="color pink" aria-label= "pink"></button>
-         <button class="color olive" aria-label= "olive"></button>
-         <button class="color blue" aria-label= "blue"></button>
-         <button class="color white" aria-label= "white"></button>
-        </article>
+        <img id="product-main"
+            src="Images/nyebilleder/Lavendermist-produktbillede.png"
+            alt="Lumina One forfra">
 
-        <article class="colorpickerText">
-            <p>Sky Blue</p>
-        </article>
+        <img id="product-back"
+            src="Images/nyebilleder/Lavendermist-produktbillede2.png"
+            alt="Lumina One bagfra">
 
-    </section>  
+        <img id="product-lifestyle"
+            src="Images/nyebilleder/Solbelyst havebord med lilla Lumina-højttaler.png"
+            alt="Lumina One i brug">
+
+    </article>
+
+    <article class="colorpickerText">
+        <p id="color-name">Lavender Mist</p>
+    </article>
+
+<!-- Farverne navne -->
+    <article class="color-pickerbox">
+
+        <button class="color lilac active"
+            aria-label="Lavender Mist"></button>
+
+        <button class="color pink"
+            aria-label="Dusty Rose"></button>
+
+        <button class="color olive"
+            aria-label="Sage Green"></button>
+
+        <button class="color blue"
+            aria-label="Sky Blue"></button>
+
+        <button class="color white"
+            aria-label="Moonlight White"></button>
+
+    </article>
+
+</section>
 
 <section class="universe">
         <h3>Vælg dit eget <span>univers</span></h3>
@@ -353,7 +380,7 @@
    
 
 </footer>
-
+<script src="js/script.js"></script>
 </body>
 </html>
 

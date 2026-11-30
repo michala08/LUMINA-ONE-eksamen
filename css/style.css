@@ -293,52 +293,77 @@ button {
 
 .color-picker {
     background-color: #FFFEDF;
-    position: relative;
     display: flex;
-    justify-content: flex-end;
-    padding: 50px;
-    padding-bottom: 370px;
-
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 24px;
 }
 
-.color-picker img {
-   position: absolute;
-   top: 10px;
-   left: 0px;
-   bottom: 50px;
-   height: 700px;
-   width: auto;
-   margin-right: 40px;
+.product-gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+    width: 100%;
+    aspect-ratio: 1.7;
+}
+
+.product-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 0;
+}
+
+#product-main {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+#product-back {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+#product-lifestyle {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.colorpickerText {
+    color: var(--textcolorGradient2);
+    font-family: futura, sans-serif;
+    text-align: center;
 }
 
 .color-pickerbox {
     display: flex;
-    flex-direction: column;
-    position: relative;
-    top: 100px;
-    right: 220px;
-    gap: 20px;
-    padding: 18px;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    padding: 18px 28px;
     width: fit-content;
     border-radius: 50px;
     background-color: var(--heroProduct);
     box-shadow: 6px 4px 5px rgba(0, 0, 0, 0.18);
 }
 
-.colorpickerText {
-    position: relative;
-    top: 335px;
-    right: 190px;
-    color: var(--textcolorGradient2);
-    font-family: futura, sans-serif;
+.color {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease;
 }
 
-.color {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: none;
-    cursor: pointer;
+.color:hover {
+    transform: scale(1.1);
+}
+
+.color.active {
+    border-color: black;
 }
 
 .lilac {
