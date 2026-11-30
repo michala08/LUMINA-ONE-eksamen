@@ -302,10 +302,11 @@ button {
 
 .product-gallery {
     display: grid;
-    grid-template-columns: 2fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-rows: repeat(2, minmax(0, 1fr));
     gap: 30px;
     width: 100%;
+    max-width: 1200px;
     aspect-ratio: 1.7;
 }
 
@@ -314,6 +315,8 @@ button {
     height: 100%;
     object-fit: cover;
     min-height: 0;
+    min-width: 0;
+    display: block;
 }
 
 #product-main {

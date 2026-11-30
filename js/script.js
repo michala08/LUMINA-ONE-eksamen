@@ -1,3 +1,4 @@
+// Finder de relevante elementer i html'en
 const mainImage = document.querySelector("#product-main");
 const backImage = document.querySelector("#product-back");
 const lifestyleImage = document.querySelector("#product-lifestyle");
@@ -5,21 +6,28 @@ const colorName = document.querySelector("#color-name");
 
 const buttons = document.querySelectorAll(".color-pickerbox .color");
 
+// changecolor er en funktion, der er genanvendelig og skifter alle tre billeder og teksten, når brugeren klikker på en farveknap. 
+// Den tager tre parametre: farven, navnet og knappen, der blev klikket på.
 function changeColor(color, name, button) {
 
+// .src = ændrer billederne til den valgte farve
     mainImage.src = `Images/produktimages2/${color}-front.png`;
 
     backImage.src = `Images/produktimages2/${color}-back.png`;
 
     lifestyleImage.src = `Images/produktimages2/${color}-lifestyle.png`;
 
-    colorName.textContent = name;
+// .textcontent = ændrer teksten til den valgte farve    
+    colorName.textContent = name; 
 
+// Fjerner stroke fra de andre farver.
     buttons.forEach(btn => btn.classList.remove("active"));
 
+// Tilføjer stroke til den valgte farve.
     button.classList.add("active");
 }
 
+// add event listeners registrere når brugeren klikker på farveknapperne 
 document.querySelector(".lilac").addEventListener("click", function() {
     changeColor("lavender", "Lavender Mist", this);
 });
