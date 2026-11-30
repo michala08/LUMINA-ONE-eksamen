@@ -1,5 +1,3 @@
-
-
 :root {
     /* Basisfarver og genanvendelige design */
     --backgroundcolor: #fcfdfc;
@@ -15,7 +13,9 @@
     --produktfarve5: #EDF1F6;
     --hedder: #48383B;
     --Cta: #FFFEDF;
-    --heroProduct: #f3f3CD
+    --hoverCta: #F9FFB2;
+    --heroProduct: #f3f3CD;
+    --darkgreen: #55544A;
 }
 
 
@@ -230,6 +230,20 @@ button {
     display: flex;
     align-items: center;
     gap: 10px;
+    border: 2px solid var(--darkgreen);
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.hero-button button {
+    color: var(--darkgreen);
+    background-color: transparent;
+    border: 0;
+}
+
+.hero-button:hover {
+    background-color: var(--hoverCta);
+    color: var(--darkgreen);
 }
 
 .hero-button img {
@@ -248,13 +262,15 @@ button {
 }
 
     .produkt-beskrivelse h3 {
-        font-family: futura, sans-serif;
-        font-weight: lighter;
+        font-family: Vazirmatn, sans-serif;
+        font-weight: semi-bold;
+        color: var(--darkgreen);
     }
 
     .produkt-beskrivelse p {
-        font-family: vazirmatn, sans-serif;
+        font-family: Vazirmatn, sans-serif;
         font-weight: lighter;
+        color: var(--darkgreen);
     }
 
 .produkt-beskrivelse img{
