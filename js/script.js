@@ -7,11 +7,11 @@ const buttons = document.querySelectorAll(".color-pickerbox .color");
 
 function changeColor(color, name, button) {
 
-    mainImage.src = `Images/produktImages/${color}-front.png`;
+    mainImage.src = `Images/produktimages2/${color}-front.png`;
 
-    backImage.src = `Images/produktImages/${color}-back.png`;
+    backImage.src = `Images/produktimages2/${color}-back.png`;
 
-    lifestyleImage.src = `Images/produktImages/${color}-lifestyle.png`;
+    lifestyleImage.src = `Images/produktimages2/${color}-lifestyle.png`;
 
     colorName.textContent = name;
 
@@ -25,7 +25,7 @@ document.querySelector(".lilac").addEventListener("click", function() {
 });
 
 document.querySelector(".pink").addEventListener("click", function() {
-    changeColor("pink", "Rose Pink", this);
+    changeColor("pink", "Dusty Rose", this);
 });
 
 document.querySelector(".olive").addEventListener("click", function() {
