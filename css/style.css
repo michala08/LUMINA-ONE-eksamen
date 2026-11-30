@@ -5,6 +5,7 @@
     --backgroundcolor: #fcfdfc;
     --textcolor: black;
     --textcolor2: white;
+    --textcolorheder: #FFFEDF; 
     --textcolorGradient: rgba(255, 255, 255, 0.55);
     --textcolorGradient2: rgba(0, 0, 0, 0.50);
     --produktfarve1: #CEC5D3;
@@ -12,7 +13,7 @@
     --produktfarve3: #C3BF7D;
     --produktfarve4: #C1D4D9;
     --produktfarve5: #EDF1F6;
-    --border-radius: black;
+    --hedder: #48383B;
     --Cta: #FFFEDF;
     --heroProduct: #f3f3CD
 }
@@ -31,8 +32,8 @@ body {
     /* Top promo-bar */
     display: flex;
     justify-content: space-between;
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--hedder);
+    color: var(--textcolorheder);
     text-align: center;
     padding: 8px 20px;
     font-size: 11px;
@@ -153,7 +154,7 @@ button {
     /* Hero-banner med fuldskærms baggrundsbillede */
     position: relative;
     background-image: linear-gradient(to right, rgba(1, 1, 1, 0.75), transparent 70%),
-     url('../Images/produktImages/HeroImg.png');
+     url('../Images/nyeBilleder/Hero-billede.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
