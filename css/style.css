@@ -154,7 +154,7 @@ button {
     /* Hero-banner med fuldskærms baggrundsbillede */
     position: relative;
     background-image: linear-gradient(to right, rgba(1, 1, 1, 0.75), transparent 70%),
-     url('../Images/nyeBilleder/Hero-billede.png');
+     url('../Images/nyebilleder/Hero-billede.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -165,15 +165,15 @@ button {
 .hero h1 {
     /* Placering af hero-overskrift */
     position: absolute;
-    top: 200px;
+    top: 230px;
     left: 50px;
     right: 30px;
-    font-size: 50px;
+    font-size: 70px;
     color: var(--textcolor2);
     text-align: left;
     padding: 10, 20px;
     font-family: vazirmatn, sans-serif;
-    font-weight: lighter;
+    font-weight: extra-bold;
 
 
 }
@@ -181,8 +181,8 @@ button {
 .hero-text p {
     /* Understøttende tekst i hero-sektionen over h1*/
     position: absolute;
-    top: 180px;
-    left: 50px;
+    top: 210px;
+    left: 55px;
     right: 30px;
     font-size: 17px;
     color: var(--textcolorGradient);
@@ -196,15 +196,15 @@ button {
 
 .hero-text h1 span {
     /* Fremhævet tekst i hero-overskriften */
-    font-family: futura, sans-serif;
-    font-weight: lighter;
+    font-family: vazirmatn, sans-serif;
+    font-weight: extra-bold;
 }
 
 .hero-text-under p {
     /* Understøttende tekst i hero-sektionen under h1*/
     position: absolute;
-    top: 300px;
-    left: 50px;
+    top: 330px;
+    left: 55px;
     right: 30px;
     font-size: 20px;
     color: var(--textcolorGradient);
@@ -214,6 +214,7 @@ button {
     line-height: 1.6;
     font-weight: 300;
     font-family: vazirmatn, sans-serif;
+    
 
 }
 
