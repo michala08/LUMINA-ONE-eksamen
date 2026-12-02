@@ -47,3 +47,24 @@ document.querySelector(".blue").addEventListener("click", function() {
 document.querySelector(".white").addEventListener("click", function() {
     changeColor("white", "Moonlight White", this);
 });
+
+
+
+
+// Anmeldelser slider
+
+const anmendelser = document.querySelector(".anmendelser");
+
+const venstreKnap = document.querySelector(".knapperPilot .button-left");
+const hoejreKnap = document.querySelector(".knapperPilot .button-right");
+
+// Næste anmeldelse
+// appenChild flytter den første anmeldelse om bagest (1 gang til siden, ved siden af den midterste anmeldelse)
+hoejreKnap.addEventListener("click", function () {
+    anmendelser.appendChild(anmendelser.firstElementChild);
+});
+
+// Forrige anmeldelse
+venstreKnap.addEventListener("click", function () {
+    anmendelser.prepend(anmendelser.lastElementChild);
+});

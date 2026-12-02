@@ -411,6 +411,7 @@ button {
   max-width: 1400px;
   margin: 0 auto;
   padding: 60px 40px;
+  margin-top: 80px;
 }
 
 .universe h3 {
@@ -517,15 +518,19 @@ så indholdet kan placeres i kolonner og rækker. */
 .oplevelser {
     display: flex;
     justify-content: center;
-    margin-bottom: -100px;
+    margin-bottom: -42px;
+    margin-top: 150px;
 
 }
 
 .oplevelser h3 {
     text-align: center;
-    font-size: 42px;
+    font-size: 50px;
     font-family: vazirmatn, sans-serif;
     font-weight: lighter;
+    position: relative;
+    top: -50px;
+    color: var(--darkgreen);
 
 }
 
@@ -538,7 +543,7 @@ så indholdet kan placeres i kolonner og rækker. */
 }
 
 .vectorbillede {
-    background-image: url('../Images/Icons/flowyVector1.svg');
+    background-image: url('../Images/nyebilleder/nyvector-oplevelser.png');
     background-repeat: no-repeat;
     background-size: 100% auto;
     background-position: center top;
@@ -548,31 +553,66 @@ så indholdet kan placeres i kolonner og rækker. */
 .anmendelser {
     display: flex;
     justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
+    align-items: flex-start;
+
+    /* alle fem anmeldelser bliver på samme række */
+    flex-wrap: nowrap;
+    gap: 0px;
     color: var(--textcolor);
-    padding: 160px;
-    margin-bottom: 40px;
-    margin-top:40px;
+    padding: 80px 0 140px;
+    overflow: hidden;
 }
 
 .anmendelserbox1{
-    display:flex;
-    justify-content: center;
-    gap: 20px;
+    display: flex;
     flex-direction: column;
-    font-size: 20px;
-    background-color:#fcfdfc;
-    padding: 40px;
-    border-radius: 12%;
-    min-height: 250px;
-    width: 220px;
-    max-width: 100%;
+    justify-content: flex-start;
+    gap: 20px;
+
+    width: 475px;
+    height: 475px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    padding: 30px;
+    background-color: #fcfdfc;
+    border-radius: 20px;
     font-family: vazirmatn, sans-serif;
-    font-weight: lighter;
+
+    transition: transform 0.5s ease, opacity 0.5s ease;
 
 }
+
+/* Yderste venstre anmeldelse */
+.anmendelserbox1:nth-child(1) {
+  transform: translateX(170px) translateY(230px) scale(0.5);
+    opacity: 0.3;
+}
+
+/* Venstre anmeldelse */
+.anmendelserbox1:nth-child(2) {
+    transform: translateX(30px) translateY(115px) scale(0.75);
+    opacity: 0.5;
+}
+
+/* Midterste anmeldelse */
+.anmendelserbox1:nth-child(3) {
+    transform: scale(1);
+    opacity: 1;
+}
+
+/* Højre anmeldelse */
+.anmendelserbox1:nth-child(4) {
+    transform: translateX(-30px) translateY(115px) scale(0.75);
+    opacity: 0.5;
+}
+
+/* Yderste højre anmeldelse */
+.anmendelserbox1:nth-child(5) {
+    transform: translateX(-170px) translateY(230px) scale(0.5);
+    opacity: 0.3;
+}
+
 
 .anmendelserbox1 h3{    
     display: flex;
@@ -586,16 +626,18 @@ så indholdet kan placeres i kolonner og rækker. */
     background-color: #D9A8B2;
     margin: 0 auto 10px;
     font-family: vazirmatn, sans-serif;
+    color: var(--darkgreen);
 }
 
-.anmendelserbox1 p {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.anmendelserbox1 > p {
     text-align: center;
-    font-size: 16px;
-    padding: 10px;
+    font-size: 22px;
+    line-height: 1.5;
+    max-width: 300px;
+    margin: 0 auto;
+    font-weight: 400;
     font-family: vazirmatn, sans-serif;
+    color: var(--darkgreen);
 
 
 }
@@ -606,10 +648,14 @@ så indholdet kan placeres i kolonner og rækker. */
     gap: 5px;
     align-items: center;
     text-align: center;
+    margin-top: auto;
 }
 
 .anmendelserbox1Person p {
-    font-size:  12px;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 0;
+    color: var(--darkgreen);
 }
 
 .anmendelserbox1Person img {
@@ -622,18 +668,18 @@ så indholdet kan placeres i kolonner og rækker. */
     justify-content: center;
     align-items: center;
     gap: 20px;
-    position: relative;
-    top: -140px;
     z-index: 10;
+    position: relative;
+    top: -100px;    
 }
 
 .button-left {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 70px;
-    height: 70px;
-    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    border: 2px solid var(--darkgreen);
     background-color: #fffde8;
     border-radius: 50%;
     cursor: pointer;
@@ -649,9 +695,9 @@ så indholdet kan placeres i kolonner og rækker. */
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 70px;
-    height: 70px;
-    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    border: 2px solid var(--darkgreen);
     background-color: #fffde8;
     border-radius: 50%;
     cursor: pointer;
@@ -669,7 +715,7 @@ så indholdet kan placeres i kolonner og rækker. */
     padding: 60px;
     display: grid;
     grid-template-columns: 1fr 1.35fr;
-    gap: 70px;
+    gap: 100px;
     align-items: center;
 }
 
