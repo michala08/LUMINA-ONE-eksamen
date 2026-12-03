@@ -934,6 +934,11 @@ så indholdet kan placeres i kolonner og rækker. */
     align-items: center;
 }
 
+.store-button .apple-icon {
+    height: 35px;
+    width: auto;
+}
+
 .store-button img {
     width: 100%;
     height: 100%;
@@ -943,13 +948,12 @@ så indholdet kan placeres i kolonner og rækker. */
 
 .infoApp {
     grid-column: 1 / -1;
-
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
-
     color: var(--darkgreen);
     padding: 0;
+    margin-bottom: 50px;
 }
 
 .infoApp article {
@@ -981,16 +985,17 @@ så indholdet kan placeres i kolonner og rækker. */
 }
 
 
-
 .brand-billede {
-    background-image: url('../Images/produktImages/pigerISkov2.svg');
+    background-image: url('../Images/nyebilleder/stort_stemnings_billede.svg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    margin-top: 100px;
 }
 
 .brandtext {
     text-align: center;
+    padding-top: 0px;
     padding-bottom: 1700px;
 }
 
@@ -1001,8 +1006,8 @@ så indholdet kan placeres i kolonner og rækker. */
     text-align: center;
     font-size: 70px;
     position: relative;
-    top: 80px;
-    margin-bottom: 10px;
+    top: -80px;
+    margin: 0;
 }
 
 .logopicture {
