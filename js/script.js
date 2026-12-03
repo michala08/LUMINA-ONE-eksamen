@@ -68,3 +68,28 @@ hoejreKnap.addEventListener("click", function () {
 venstreKnap.addEventListener("click", function () {
     anmendelser.prepend(anmendelser.lastElementChild);
 });
+
+
+// Farvevælger til Grab N' Go
+
+// querySelectorALL finder alle matchende elementer.
+const grabButtons = document.querySelectorAll(".farvergrab button");
+
+// querySelector finder det første matchende element.
+const grabImage = document.querySelector(".grab-image img");
+const grabColorName = document.querySelector(".farvelinjer strong");
+
+// forEach gennemgår alle elementerne i vores samling, ét ad gangen, så man kan genbruge koden
+grabButtons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        // skifter billederne 
+        grabImage.src = button.dataset.image;
+
+        // skifter teksten til den valgte farve
+        grabColorName.textContent = button.dataset.color;
+
+    });
+
+});
