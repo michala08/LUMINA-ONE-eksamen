@@ -827,13 +827,16 @@ så indholdet kan placeres i kolonner og rækker. */
 
 .app-section {
     display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    align-items: center;
-    gap: 100px;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    column-gap: 65px;
+    row-gap: 60px;
 
     max-width: 1500px;
     margin: 0 auto;
-    padding: 100px 50px;
+    padding: 80px 60px;
+    color: var(--textcolor);
+    box-sizing: border-box;
 }
 
 .app-images {
@@ -843,14 +846,16 @@ så indholdet kan placeres i kolonner og rækker. */
     .app-image {
         display: block;
         width: 100%;
+        aspect-ratio: 1.3;
+        object-fit: cover;
         border-radius: 24px;
     }
 
     .telefonpng-image {
         position: absolute;
-        width: 45%;
-        right: -12%;
-        bottom: -10%;
+        width: 47%;
+        right: -7%;
+        bottom: -32px;
 
     }
 
@@ -858,90 +863,121 @@ så indholdet kan placeres i kolonner og rækker. */
     max-width: 550px;
 }
 
-.app-text-container p {
-    font-family: Vazirmatn, sans-serif;
-    font-size: 20px;
-    font-weight: lighter;
-}
-
-    .app-overskrift h2 {
-        font-family: futura, sans-serif;
-        font-weight: lighter;
-        font-size: 50px;
-        margin: 0 0 40px;
-     }
-
-     .app-text {
-        font-family: Vazirmatn, sans-serif;
-        font-size: 20px;
-        line-height: 1.5;
-        margin-bottom: 40px;
-     }
-
-     .app-text2 {
-        font-family: Vazirmatn, sans-serif;
-        font-size: 20px;
-        line-height: 1.5;
-        margin-bottom: 40px;
-     }
-
-     .app-text-container h2 span {
-        font-family: IBM Plex Serif;
-        font-style: italic;
-        font-size: 65px;
-        color: var(--produktfarve2);
-        font-weight: 700;
-     }
-
-     
-.app-buttons {
-    display: flex;
-    gap: 30px;
-    margin-top: 60px;
-}
-
-.store-button img {
-    height: 50px;
-    width: auto;
-    border-radius: 180px;
-    background-color: var(--produktfarve2);
-    padding: 10px 25px;
-    border: solid 2px var(--border-radius);
-}
-
-
-.infoApp {
+/* overskriften skal fylde hele bredden af griddet */
+ .app-overskrift {
     grid-column: 1 / -1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 200px;
-    color: var(--textcolor);
-    padding: 30px;
-
-}
-
-.infoApp-item1, .infoApp-item2, .infoApp-item3  {
-    display: flex;
-    flex-direction: column;
-    gap: 0px;
-    align-items: center;
     text-align: center;
 }
 
-.infoApp p {
-        margin: 5px 0 4px 0;
-        font-family: vazirmatn, sans-serif;
-        font-weight: lighter;
-        font-size: 20px;
+.app-overskrift h2 {
+    font-family: Vazirmatn, sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    color: var(--textcolor);
+    margin: 0;
+    color: var(--darkgreen);
+}
 
+.app-overskrift span {
+    font-family: "IBM Plex Serif", serif;
+    font-style: italic;
+    font-weight: 700;
+    color: var(--produktfarve2);
+}
+
+.app-text-container {
+    max-width: 100%;
+}
+
+.app-text-container h3 {
+    font-family: Vazirmatn semi bold, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin: 0 0 40px;
+    color: var(--darkgreen);
+}
+
+.app-text-container p {
+    font-family: Vazirmatn lighter, sans-serif;
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--darkgreen);
+}
+
+.app-text {
+    margin: 0 0 25px;
+}
+
+.app-text2 {
+    margin: 0;
+}
+     
+.app-buttons {
+    display: flex;
+    gap: 25px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.store-button {
+    background-color: var(--Cta);
+    border: 1.5px solid var(--darkgreen);
+    border-radius: 180px;
+    padding: 10px 25px;
+    width: 195px;
+    height: 58px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.store-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.infoApp {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+
+    color: var(--darkgreen);
+    padding: 0;
+}
+
+.infoApp article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.infoApp img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .infoApp h3 {
-    margin: 5px 0 4px 0;
-    font-size: 26px;
-    font-family: futura, sans-serif;
-    font-weight: lighter;
+    font-family: Vazirmatn, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.infoApp p {
+    font-family: Vazirmatn, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    margin: 0;
 }
 
 
