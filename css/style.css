@@ -1005,15 +1005,6 @@ så indholdet kan placeres i kolonner og rækker. */
     margin: 0;
 }
 
-.logopicture {
-    display: block;
-    height: 40px;
-    width: auto;
-    position: relative;
-    top: 130px;
-    margin: 0 auto;
-}
-
 .billedgalleri {
     position: relative;
     width: 100%;
