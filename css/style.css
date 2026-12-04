@@ -35,7 +35,7 @@ body {
     background-color: var(--hedder);
     color: var(--textcolorheder);
     text-align: center;
-    padding: 8px 20px;
+    padding: 15px 20px;
     font-size: 11px;
     letter-spacing: 0.5px;
 }
@@ -934,11 +934,6 @@ så indholdet kan placeres i kolonner og rækker. */
     align-items: center;
 }
 
-.store-button .apple-icon {
-    height: 35px;
-    width: auto;
-}
-
 .store-button img {
     width: 100%;
     height: 100%;
@@ -990,7 +985,7 @@ så indholdet kan placeres i kolonner og rækker. */
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    margin-top: 100px;
+    margin-top: 80px;
 }
 
 .brandtext {
