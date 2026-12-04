@@ -426,7 +426,7 @@ button {
 .universe h3 span {
     font-family: IBM Plex Serif;
     font-style: italic;
-    font-weight: 700;
+    font-weight: bolder;
     color: var(--produktfarve2);
     font-size: larger;
 }
@@ -527,7 +527,7 @@ så indholdet kan placeres i kolonner og rækker. */
     text-align: center;
     font-size: 50px;
     font-family: vazirmatn, sans-serif;
-    font-weight: lighter;
+    font-weight: bolder;
     position: relative;
     top: -50px;
     color: var(--darkgreen);
@@ -539,7 +539,7 @@ så indholdet kan placeres i kolonner og rækker. */
     color:#D9A8B2;
     font-family: IBM Plex Serif;
     font-size: larger;
-    font-weight: 700;
+    font-weight: bolder;
 }
 
 .vectorbillede {
@@ -622,7 +622,7 @@ så indholdet kan placeres i kolonner og rækker. */
     height: 70px;
     border-radius: 50%;
     font-size: 28px;
-    font-weight: 400;
+    font-weight: lighter;
     background-color: #D9A8B2;
     margin: 0 auto 10px;
     font-family: vazirmatn, sans-serif;
@@ -728,7 +728,7 @@ så indholdet kan placeres i kolonner og rækker. */
 .grab-text h2 {
     font-family: Vazirmatn, sans-serif;
     font-size: 50px;
-    font-weight: 700;
+    font-weight: bolder;
     margin: 0 0 40px;
     color: var(--darkgreen);
     
@@ -737,7 +737,7 @@ så indholdet kan placeres i kolonner og rækker. */
 .intro {
     font-family: Vazirmatn, sans-serif;
     font-size: 30px;
-    font-weight: 400;
+    font-weight: lighter;
     margin: 0 0 30px;
 }
 
@@ -745,14 +745,14 @@ så indholdet kan placeres i kolonner og rækker. */
     font-family: Vazirmatn, sans-serif;
     font-size: 30px;
     line-height: 1.6;
-    font-weight: 400;
+    font-weight: lighter;
     margin: 0 0 30px;
 }
 
 .matriale {
     font-family: Vazirmatn, sans-serif;
     font-size: 30px;
-    font-weight: 400;
+    font-weight: lighter;
     margin: 0 0 35px;
 }
 
@@ -772,7 +772,7 @@ så indholdet kan placeres i kolonner og rækker. */
 }
 
 .farvelinjer strong {
-    font-weight: 400;
+    font-weight: lighter;
 }
 
 .farvergrab {
@@ -837,6 +837,7 @@ så indholdet kan placeres i kolonner og rækker. */
     padding: 80px 60px;
     color: var(--textcolor);
     box-sizing: border-box;
+    margin-top: 80px;
 }
 
 .app-images {
@@ -872,7 +873,7 @@ så indholdet kan placeres i kolonner og rækker. */
 .app-overskrift h2 {
     font-family: Vazirmatn, sans-serif;
     font-size: 50px;
-    font-weight: 500;
+    font-weight: bolder;
     color: var(--textcolor);
     margin: 0;
     color: var(--darkgreen);
@@ -1006,67 +1007,55 @@ så indholdet kan placeres i kolonner og rækker. */
 }
 
 .billedgalleri {
-    position: relative;
     width: 100%;
-    padding: 15px 20px;
-    box-sizing: border-box;
+
+    /* skjuler billeder uden for skærmen */
+    overflow: hidden;
     background-color: #939975;
+    position: relative;
+    margin-top: -200px;
 }
 
-.billedgalleri img {
-width: 100%;
-height: 650px;
-object-fit: cover;
-display: block;
-border-radius: 25px;
-}
+.galleri-track {
 
-.arrow {
-    position: absolute;
-    top: 50%;
-    transform: translate(-50%);
-
-    width: 70px;
-    height: 70px;
-
-    border-radius: 50%;
-    border: 2px solid black;
-    background-color: #fffde8;
-    
-    font-size: 45px;
-    cursor: pointer;
-}
-
-.arrow-left {
+    /* billederen kommer efter hinanden */
     display: flex;
-    justify-content: center;
-    align-items: center;
-    left: 70px;
+    width: max-content;
+
+    /* 30 sek i en lige linje uendeligt */
+    animation: galleri 30s linear infinite;
 }
 
-.arrow-left img {
-    height: 30px;
-    width: auto;
+.galleri-track img {
+
+    /* hvert billede fylder en halv skærms brede */
+    width: 50vw;
+    height: 650px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-right: 10px solid #939975;
+    box-sizing: border-box;
 }
 
+@keyframes galleri {
+    from {
+        transform: translateX(0);
+    }
 
-.arrow-right {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    right: 0px;
+    /* Flytter billedrækken mod venstre med halvdelen af dens samlede bredde */
+    to {
+        transform: translateX(-50%);
+    }
 }
 
-.arrow-right img {
-    height: 30px;
-    width: auto;
-}
 
 .nyhedsbrev{
-    background-image: url('../Images/Icons/nyhedsbrevVector.png');
+    background-image: url('../Images/nyebilleder/vector_2.svg');
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
+    background-image: url('../Images/nyebilleder/vector_2.svg'),
+    linear-gradient(to bottom, transparent 40%, var(--Cta) 40%);
 
     width: 100%;
     box-sizing: border-box;
@@ -1085,32 +1074,27 @@ border-radius: 25px;
 }
 
 .nyhedsbrev-text h2{
-    font-size: 38px;
+    font-size: 32px;
     margin-bottom: 15px;
     font-family: Vazirmatn, sans-serif;
-    font-weight: lighter;
-}
-
-.nyhedsbrev-text h2 span{
-    font-family: futura, sans-serif;
-    font-weight: lighter;
+    font-weight: bolder;
+    color: var(--darkgreen);
 }
 
 .nyhedsbrev-text p {
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1.5;
     font-family: Vazirmatn, sans-serif;
     font-weight: lighter;
+    color: var(--darkgreen);
 }
 
 .ja-tak {
-    background-color: #D9A8B2;
-    border: 2px solid black;
+    background-color: var(--Cta);
+    border: 2px solid var(--darkgreen);
     border-radius: 50px;
-
-    padding: 18px 65px;
+    padding: 12px 32px;
     font-size: 24px;
-
     cursor: pointer;
 }
 
@@ -1118,139 +1102,27 @@ border-radius: 25px;
     transform: translateY(-30px);
     font-family: vazirmatn, sans-serif;
     font-weight: lighter;
+    color: var(--darkgreen);
 
 }
 
-@media (max-width: 600px) {
-    .billedgalleri {
-        padding: 15px 5px 0;
-    }
-
-    .billedgalleri img {
-        height: 210px;
-        border-radius: 4px;
-    }
-
-    .arrow {
-        width: 20px;
-        height: 20px;
-        border-width: 1px;
-        font-size: 12px;
-    }
-
-    .arrow-left {
-        left: 45px;
-    }
-
-    .arrow-right {
-        right: 28px;
-    }
-
-    .arrow-left img,
-    .arrow-right img {
-        height: 10px;
-    }
-
-    .nyhedsbrev {
-        box-sizing: border-box;
-        width: 100%;
-        min-height: 110px;
-        margin: -55px 0 0;
-        padding: 42px 20px 14px;
-        gap: 12px;
-        background-size: 100% 100%;
-        align-items: center;
-    }
-
-    .nyhedsbrev-text {
-        flex: 1 1 auto;
-        transform: none;
-    }
-
-    .nyhedsbrev-text h2 {
-        font-size: 12px;
-        margin: 0 0 3px;
-    }
-
-    .nyhedsbrev-text p {
-        font-size: 8px;
-        line-height: 1.25;
-        margin: 0;
-        max-width: 190px;
-    }
-
-    .ja-tak {
-        transform: none;
-        padding: 4px 12px;
-        font-size: 8px;
-        border-width: 1px;
-    }
-
-    .kontakt {
-        padding-top: 20px;
-        display: grid;
-        grid-template-columns: 1.4fr 1fr 1fr 1fr;
-        gap: 10px;
-        align-items: start;
-    }
-
-    .kontaktInfo {
-        padding: 10px 5px 0;
-    }
-
-    .logo {
-        height: auto;
-        width: 115px;
-    }
-
-    .kontakt p,
-    .footerPunkter1 p,
-    .footerPunkter2 p,
-    .footerPunkter3 p {
-        width: auto;
-        font-size: 6px;
-        line-height: 1.5;
-        font-family: vazirmatn, sans-serif;
-        font-weight: lighter;
-
-    }
-
-    .footerPunkter1,
-    .footerPunkter2,
-    .footerPunkter3 {
-        top: 10px;
-        right: auto;
-    }
-
-    .footerPunkter1 h3,
-    .footerPunkter2 h3,
-    .footerPunkter3 h3 {
-        font-size: 7px;
-        font-family: vazirmatn, sans-serif;
-
-    }
-
-    .insta,
-    .tiktok,
-    .facebook {
-        height: 9px;
-    }
-}
-
-
-.kontakt{
-    padding-top: 120px;
+.kontakt {
+    padding: 120px 60px 40px;
     background-color: var(--Cta);
-    display: flex;
-    justify-content: baseline;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 50px;
+    align-items: start;
     position: relative;
     z-index: 1;
-    margin-top: -120px;
+    margin-top: -80px;
 }
+
 .kontaktInfo {
-    display: column;
-    justify-content: baseline;
-    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
 }
 
 .kontaktInfo p {
@@ -1259,73 +1131,82 @@ border-radius: 25px;
 
 .kontakt p {
     line-height: 25px;
-    font-size: 17px;
-    width: 400px;
+    font-size: 18px;
     margin-bottom: 20px;
     margin-top: 20px;
     font-family: vazirmatn, sans-serif;
-    font-weight: lighter;
+    font-weight: 400;
+    color: var(--darkgreen);
 }
 
 .kontakt h3 {
-    font-family: futura, sans-serif;
-    font-weight: lighter;
-    font-size: 24px;
+    font-family: vazirmatn, sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    color: var(--darkgreen);
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 
-.footerPunkter1 {
-    position: relative;
-    top: 90px;
-    right: 0px;
-}
 
-.footerPunkter2 {
-    position: relative;
-    top: 90px;
-    right: 150px;
-}
-
-.footerPunkter3 {
-    position: relative;
-    top: 90px;
-    right: 300px;
-}
-
-.footerPunkter1 p, .footerPunkter2 p, .footerPunkter3 p {
-    font-size: 14px;
-    line-height: 30px;
+.footerPunkter1 p,
+.footerPunkter2 p,
+.footerPunkter3 p {
+    font-size: 18px;
+    line-height: 55px;
     font-family: vazirmatn, sans-serif;
     font-weight: lighter;
+    color: var(--darkgreen);
+    margin: 0;
 }
 
 /* logo kun*/
-.logo {
-    height: 100px;
-    width: auto;
-    padding-bottom: 30px;
+.kontaktInfo .logo {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    padding-bottom: 20px;
+    margin-left: 0px;
 }
 
-.insta, .tiktok, .facebook {
-    height: 20px;
+.sociale-medier {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.insta{
+    height: 35px;
+    width: auto;
+}
+
+.tiktok {
+    height: 40px;
+    width: auto;
+}
+
+.facebook {
+    height: 30px;
     width: auto;
 }
 
 .copyright {
     position: relative;
     display: flex;
-    justify-content: flex-start;
-    gap: 770px;
+    justify-content: space-between;
+    align-items: center;
     background-color: var(--Cta);
-    padding: 50px;
+    padding: 40px 60px;
 }
 
 .copyright::before {
     content: "";
     position: absolute;
     top: 0;
-    left: 50px;
-    right: 90px;   
-    height: 2px;
+    left: 60px;
+    right: 60px;
+    height: 1px;
     background-color: var(--textcolor);
 }
 
@@ -1336,14 +1217,15 @@ border-radius: 25px;
 
 .rights p, .links p {
     font-family: vazirmatn, sans-serif;
-    font-weight: lighter;
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--darkgreen);
+    margin: 0;
 }
 
 .links {
     display: flex;
-    position: relative;
-    gap: 20px;
-    right: 40px;
+    gap: 80px;
 }
 
 /* SLUT */
