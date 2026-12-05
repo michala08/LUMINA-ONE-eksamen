@@ -108,6 +108,9 @@ button {
 .topmenu h3 {
     font-family: futura, sans-serif;
     font-weight: lighter;
+    font-size: 20px;
+    color: var(--textcolor2);
+    margin: 0;
 }
 
 .menu-group, .icons-group {
@@ -115,8 +118,7 @@ button {
     align-items: center;
     gap: 20px;
     font-family: futura, sans-serif;
-    font-weight: lighter;
-
+    font-weight: 300;
 }
 
 
@@ -135,13 +137,6 @@ button {
     width: auto;
 }
 
-.topmenu h3 {
-    font-size: 20px;
-    color: var(--textcolor2);
-    margin: 0;
-}
-
-
 .logo {
     /* Brandlogo */
     margin: 0 auto;
@@ -157,7 +152,6 @@ button {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    display: column;
     height: 680px;
 }
 
@@ -170,9 +164,8 @@ button {
     font-size: 70px;
     color: var(--textcolor2);
     text-align: left;
-    padding: 10, 20px;
     font-family: vazirmatn, sans-serif;
-    font-weight: extra-bold;
+    font-weight: 800;
 
 
 }
@@ -186,17 +179,16 @@ button {
     font-size: 17px;
     color: var(--textcolorGradient);
     text-align: left;
-    padding: 10, 20px;
     padding-top: 25px;
-    line-height: 1.6;
+    line-height: 1 6;
     font-family: vazirmatn, sans-serif;
-    font-weight:lighter;
+    font-weight: 300;
 }
 
 .hero-text h1 span {
     /* Fremhævet tekst i hero-overskriften */
     font-family: vazirmatn, sans-serif;
-    font-weight: extra-bold;
+    font-weight: 800;
 }
 
 .hero-text-under p {
@@ -208,11 +200,10 @@ button {
     font-size: 20px;
     color: var(--textcolorGradient);
     text-align: left;
-    padding: 10, 20px;
     padding-top: 22px;
-    line-height: 1.6;
+    line-height: 1 6;
     font-weight: 300;
-    font-family: vazirmatn, sans-serif;
+    font-family: vazirmatn sans-serif;
     
 
 }
@@ -251,7 +242,7 @@ button {
 }
 
 .produkt-beskrivelse {
-    background-color: #FFFEDF;
+    background-color: var(--Cta);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -262,13 +253,13 @@ button {
 
     .produkt-beskrivelse h3 {
         font-family: Vazirmatn, sans-serif;
-        font-weight: semi-bold;
+        font-weight: 600;
         color: var(--darkgreen);
     }
 
     .produkt-beskrivelse p {
         font-family: Vazirmatn, sans-serif;
-        font-weight: lighter;
+        font-weight: 300;
         color: var(--darkgreen);
     }
 
@@ -286,12 +277,13 @@ button {
     text-align: center;
 }
 
-.produkt-beskrivelse h3, p {
+.produkt-beskrivelse h3,
+.produkt-beskrivelse p {
     margin: 5px 0 4px 0;
 }
 
 .color-picker {
-    background-color: #FFFEDF;
+    background-color: var(--Cta);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -396,12 +388,12 @@ button {
 }
 
 .blue {
-    background-color: #C1D4D9;
+    background-color: var(--produktfarve4);
     box-shadow: inset 6px 4px 5px rgba(0, 0, 0, 0.18);
 }
 
 .white {
-    background-color: #ffffff;
+    background-color: var(--produktfarve5);
     box-shadow: inset 6px 4px 5px rgba(0, 0, 0, 0.18);
 }
 
@@ -535,7 +527,7 @@ så indholdet kan placeres i kolonner og rækker. */
 
 .oplevelser h3 span {
     font-style: italic;
-    color:#D9A8B2;
+    color: var(--produktfarve2);
     font-family: IBM Plex Serif;
     font-size: larger;
     font-weight: bolder;
@@ -622,7 +614,7 @@ så indholdet kan placeres i kolonner og rækker. */
     border-radius: 50%;
     font-size: 28px;
     font-weight: lighter;
-    background-color: #D9A8B2;
+    background-color: var(--produktfarve2);
     margin: 0 auto 10px;
     font-family: vazirmatn, sans-serif;
     color: var(--darkgreen);
@@ -859,10 +851,6 @@ så indholdet kan placeres i kolonner og rækker. */
 
     }
 
-.app-text-container {
-    max-width: 550px;
-}
-
 /* overskriften skal fylde hele bredden af griddet */
  .app-overskrift {
     grid-column: 1 / -1;
@@ -1049,7 +1037,6 @@ så indholdet kan placeres i kolonner og rækker. */
 
 
 .nyhedsbrev{
-    background-image: url('../Images/nyebilleder/vector_2.svg');
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
